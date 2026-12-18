@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- إعدادات صفحة التواصل -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تواصل مع مركز رفيق لتدريب الكلاب للاستفسار عن برامج التدريب.">
+  <title>اتصل بنا | مركز رفيق لتدريب الكلاب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <!-- رأس الموقع -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="مركز رفيق - الرئيسية"><span class="brand-mark">🐕</span><span>رفيق <b>للتدريب</b></span></a>
+      <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a class="active" href="contact.html">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- مقدمة صفحة الاتصال -->
+    <section class="page-hero">
+      <div class="container"><span class="eyebrow">نحن نسمعك</span><h1>تواصل ويانا</h1><p>أرسل استفسارك عن التدريب وسنساعدك في معرفة البرنامج المناسب.</p></div>
+    </section>
+
+    <section class="section container contact-layout">
+      <!-- معلومات اتصال نموذجية للمشروع الدراسي -->
+      <aside class="contact-info">
+        <span class="eyebrow">معلومات المركز</span>
+        <h2>خلينا نتعرف على كلبك</h2>
+        <div class="contact-item"><span>📍</span><div><h3>العنوان</h3><p>بغداد، العراق (عنوان افتراضي للمشروع)</p></div></div>
+        <div class="contact-item"><span>📞</span><div><h3>رقم الهاتف</h3><a href="tel:07700000000">0770 000 0000</a></div></div>
+        <div class="contact-item"><span>✉️</span><div><h3>البريد الإلكتروني</h3><a href="mailto:hello@example.com">hello@example.com</a></div></div>
+        <div class="notice">ملاحظة: بيانات الاتصال أعلاه افتراضية لأغراض المشروع الدراسي، ويمكن استبدالها ببيانات حقيقية.</div>
+      </aside>
+
+      <!-- نموذج تواصل مع تسميات واضحة والتحقق باستخدام JavaScript -->
+      <section class="form-card">
+        <h2>أرسل استفسارك</h2>
+        <p class="form-intro">اكتب معلوماتك ونوع التدريب الذي تحتاجه.</p>
+        <form id="contactForm" novalidate>
+          <div class="form-group"><label for="fullName">الاسم الكامل</label><input id="fullName" name="fullName" type="text" placeholder="اكتب اسمك" required minlength="3"><small class="error-message" id="nameError"></small></div>
+          <div class="form-group"><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" placeholder="name@example.com" required><small class="error-message" id="emailError"></small></div>
+          <div class="form-group"><label for="dogName">اسم الكلب ونوعه</label><input id="dogName" name="dogName" type="text" placeholder="مثال: ليو - جيرمن"><small class="error-message" id="dogError"></small></div>
+          <div class="form-group"><label for="service">الخدمة المطلوبة</label>
+            <select id="service" name="service" required>
+              <option value="">اختر نوع التدريب</option><option>تدريب الطاعة</option><option>تدريب الجراء</option><option>اللعب والتفاعل</option><option>المهارات المتقدمة</option><option>استشارة سلوكية</option>
+            </select><small class="error-message" id="serviceError"></small>
+          </div>
+          <div class="form-group"><label for="message">تفاصيل الاستفسار</label><textarea id="message" name="message" rows="4" placeholder="اكتب تفاصيل أكثر عن احتياجك..." required minlength="10"></textarea><small class="error-message" id="messageError"></small></div>
+          <button class="btn btn-gold submit-btn" type="submit">إرسال الاستفسار</button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <!-- تذييل الموقع -->
+  <footer class="site-footer"><div class="container footer-inner"><p>© <span class="current-year">2026</span> مركز رفيق لتدريب الكلاب - مشروع تصميم صفحات الويب.</p><div><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a></div></div></footer>
+</body>
+</html>

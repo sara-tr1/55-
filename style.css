@@ -1,0 +1,159 @@
+/* 1) ألوان الموقع والإعدادات العامة */
+:root {
+  --dark: #171a1c;
+  --dark-soft: #252a2d;
+  --gold: #ffc629;
+  --gold-dark: #e5a900;
+  --ink: #252a2d;
+  --muted: #687078;
+  --paper: #fffdf8;
+  --line: #e8e8e4;
+  --shadow: 0 15px 38px rgba(20, 24, 27, .12);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Cairo", Tahoma, sans-serif; color: var(--ink); background: #fff; line-height: 1.85; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; }
+.container { width: min(1140px, calc(100% - 40px)); margin-inline: auto; }
+
+/* 2) رأس الموقع والشعار وروابط التنقل */
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(23,26,28,.97); color: white; border-bottom: 1px solid rgba(255,255,255,.08); }
+.header-inner { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 22px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: white; font-size: 1.35rem; font-weight: 900; }
+.brand b { color: var(--gold); }
+.brand-mark { display: grid; place-items: center; width: 43px; height: 43px; border-radius: 14px; background: var(--gold); color: var(--dark); font-size: 1.45rem; }
+.main-nav { display: flex; align-items: center; gap: 10px; }
+.main-nav a { padding: 9px 19px; border-radius: 30px; color: #e8e8e8; font-weight: 800; transition: .2s; }
+.main-nav a:hover, .main-nav a.active { color: var(--dark); background: var(--gold); }
+.menu-toggle { display: none; border: 0; border-radius: 10px; padding: 7px 13px; color: var(--dark); background: var(--gold); font-size: 1.4rem; cursor: pointer; }
+
+/* 3) الأزرار والعناوين المشتركة */
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 25px; border: 2px solid transparent; border-radius: 999px; font-weight: 900; transition: transform .2s, box-shadow .2s; cursor: pointer; }
+.btn:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.btn-gold { color: var(--dark); background: var(--gold); }
+.btn-dark { color: var(--gold); background: var(--dark); }
+.btn-outline { color: white; border-color: rgba(255,255,255,.75); }
+.eyebrow { display: inline-block; color: #b77e00; font-size: .9rem; font-weight: 900; }
+.section { padding-block: 78px; }
+.section-heading { max-width: 680px; margin: 0 auto 35px; text-align: center; }
+.section-heading h2, .about-copy h2, .contact-info h2, .form-card h2 { margin: 6px 0 8px; color: var(--dark); font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.4; }
+.section-heading p, .form-intro { margin: 0; color: var(--muted); }
+
+/* 4) واجهة الصفحة الرئيسية */
+.hero { min-height: 590px; position: relative; display: flex; align-items: center; color: white; background: var(--dark) url("../images/hero-dog-training.jpg") center 43%/cover no-repeat; }
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(13,16,17,.08), rgba(13,16,17,.88) 62%, rgba(13,16,17,.96)); }
+.hero-content { position: relative; z-index: 1; padding-block: 85px; }
+.hero-content .eyebrow { color: var(--gold); }
+.hero h1 { margin: 10px 0; font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.25; font-weight: 900; }
+.hero h1 span { color: var(--gold); }
+.hero-content p { max-width: 550px; color: #e9e9e9; font-size: 1.05rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.hero-tag { position: absolute; bottom: 20px; left: max(20px, calc((100% - 1140px)/2)); padding: 8px 17px; border: 1px solid rgba(255,255,255,.25); border-radius: 30px; background: rgba(0,0,0,.35); }
+
+/* 5) بطاقات الخدمات */
+.service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.service-card { overflow: hidden; border-radius: 19px; background: white; box-shadow: var(--shadow); transition: transform .25s; }
+.service-card:hover { transform: translateY(-6px); }
+.service-card img { width: 100%; height: 180px; object-fit: cover; }
+.service-body { padding: 18px 19px 22px; }
+.service-icon { font-size: 1.65rem; }
+.service-body h3 { margin: 4px 0; color: var(--dark); font-size: 1.15rem; }
+.service-body p { margin: 0; color: var(--muted); font-size: .92rem; }
+.booking-strip { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin-bottom: 78px; padding: 32px 38px; border-radius: 24px; color: white; background: linear-gradient(110deg, #252a2d, #101213); }
+.booking-strip .eyebrow { color: var(--gold); }
+.booking-strip h2 { margin: 4px 0; font-size: clamp(1.5rem, 3vw, 2rem); }
+.booking-strip p { margin: 0; color: #d2d5d6; }
+
+/* 6) عناوين الصفحات الداخلية */
+.page-hero { padding: 70px 0 76px; color: white; background: linear-gradient(115deg, #171a1c, #343a3d); }
+.page-hero .eyebrow { color: var(--gold); }
+.page-hero h1 { margin: 7px 0; font-size: clamp(2rem, 5vw, 3.3rem); }
+.page-hero p { margin: 0; color: #e0e1e1; }
+
+/* 7) صفحة من نحن */
+.about-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 55px; }
+.about-photo img { width: 100%; height: 400px; object-fit: cover; border-radius: 25px; box-shadow: var(--shadow); }
+.about-copy p { color: var(--muted); }
+.about-copy .btn { margin-top: 12px; }
+.soft-section { background: #faf8f2; }
+.principle-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.principle { padding: 24px 18px; border: 1px solid #eee8d9; border-radius: 18px; background: white; text-align: center; }
+.principle span { font-size: 2rem; }
+.principle h3 { margin: 7px 0 3px; color: var(--dark); }
+.principle p { margin: 0; color: var(--muted); font-size: .9rem; }
+.photo-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 15px; }
+.photo-grid img { width: 100%; height: 235px; object-fit: cover; border-radius: 18px; }
+
+/* 8) صفحة اتصل بنا والنموذج */
+.contact-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 50px; align-items: start; }
+.contact-info { padding-top: 12px; }
+.contact-item { display: flex; align-items: flex-start; gap: 14px; margin: 24px 0; }
+.contact-item > span { display: grid; place-items: center; flex: 0 0 48px; height: 48px; border-radius: 14px; background: #fff4d2; font-size: 1.35rem; }
+.contact-item h3 { margin: 0; color: var(--dark); font-size: 1rem; }
+.contact-item p, .contact-item a { display: inline-block; margin: 2px 0 0; color: var(--muted); }
+.notice { padding: 13px 15px; border-right: 4px solid var(--gold); border-radius: 8px; background: #fff8e5; color: #6e5a2b; font-size: .88rem; }
+.form-card { padding: 30px; border: 1px solid var(--line); border-radius: 23px; box-shadow: var(--shadow); }
+.form-card h2 { font-size: 1.8rem; }
+.form-intro { margin-bottom: 20px; }
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; margin-bottom: 5px; color: var(--dark); font-weight: 800; }
+.form-group input, .form-group textarea, .form-group select { width: 100%; padding: 11px 13px; border: 1px solid #d9dddf; border-radius: 11px; outline: none; background: #fcfcfb; color: var(--ink); }
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: #d59c00; box-shadow: 0 0 0 3px rgba(255,198,41,.2); }
+.form-group textarea { min-height: 115px; resize: vertical; }
+.form-group .invalid { border-color: #c62828; }
+.error-message { display: block; min-height: 19px; color: #c62828; font-size: .82rem; }
+.submit-btn { width: 100%; }
+.form-status { margin: 12px 0 0; color: #167344; font-weight: 800; }
+
+/* 9) تذييل الموقع */
+.site-footer { padding: 22px 0; color: #e4e5e5; background: #111415; }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.footer-inner p { margin: 0; font-size: .88rem; }
+.footer-inner div { display: flex; gap: 18px; }
+.footer-inner a { color: var(--gold); font-weight: 700; }
+
+/* 10) استجابة الأجهزة اللوحية */
+@media (max-width: 950px) {
+  .service-grid { grid-template-columns: repeat(2, 1fr); }
+  .principle-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-layout { gap: 28px; }
+}
+
+/* 11) استجابة الجوال بعرض 360px */
+@media (max-width: 640px) {
+  .container { width: min(100% - 30px, 1140px); }
+  .header-inner { min-height: 68px; }
+  .menu-toggle { display: block; }
+  .main-nav { display: none; position: absolute; top: 68px; right: 15px; left: 15px; padding: 12px; border-radius: 15px; background: var(--dark); box-shadow: var(--shadow); flex-direction: column; align-items: stretch; }
+  .main-nav.open { display: flex; }
+  .main-nav a { text-align: center; }
+  .hero { min-height: 570px; background-position: 38% center; }
+  .hero-shade { background: rgba(13,16,17,.68); }
+  .hero-content { padding-block: 65px; }
+  .hero h1 { font-size: 2.65rem; }
+  .hero-content p { font-size: .96rem; }
+  .hero-tag { right: 15px; left: 15px; text-align: center; }
+  .section { padding-block: 56px; }
+  .service-grid, .about-layout, .contact-layout { grid-template-columns: 1fr; }
+  .service-card img { height: 205px; }
+  .booking-strip { margin-bottom: 55px; padding: 25px 22px; flex-direction: column; align-items: flex-start; }
+  .page-hero { padding: 52px 0; }
+  .about-photo img { height: 290px; }
+  .principle-grid { grid-template-columns: 1fr 1fr; gap: 11px; }
+  .principle { padding: 17px 12px; }
+  .photo-grid { grid-template-columns: 1fr 1fr; }
+  .photo-grid img { height: 155px; }
+  .photo-grid img:first-child { grid-column: 1 / -1; }
+  .form-card { padding: 22px 17px; }
+  .footer-inner { flex-direction: column; text-align: center; }
+}
+
+/* 12) تحسين الشاشات الصغيرة جداً */
+@media (max-width: 380px) {
+  .brand { font-size: 1.12rem; }
+  .hero h1 { font-size: 2.3rem; }
+  .hero-actions .btn { width: 100%; }
+  .principle-grid { grid-template-columns: 1fr; }
+}
